@@ -8,4 +8,4 @@ Estamos refazendo os exercícios do livro em Python e criando um pacote python
 ![Dados](https://github.com/Antonino-Marques-Jares/est-basic-tipo-variaveis/blob/main/DADOS.png)
 
 ### Veja Postagem
-![Tipo de Dados](https://www.areadetrampo.com.br/tipo-de-variaveis/)
+[Tipo de Dados](https://www.areadetrampo.com.br/tipo-de-variaveis/)
