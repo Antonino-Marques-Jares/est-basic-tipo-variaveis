@@ -4,5 +4,5 @@
 #### 2.1 Tipo de Dados
 
 Estamos refazendo os exercícios do livro em Python e criando um pacote python
-
-!["Dados"]("https://github.com/Antonino-Marques-Jares/est-basic-tipo-variaveis/blob/main/DADOS.png")
+![Metadados](https://github.com/Antonino-Marques-Jares/est-basic-tipo-variaveis/blob/main/METADADOS.png)
+![Dados](https://github.com/Antonino-Marques-Jares/est-basic-tipo-variaveis/blob/main/DADOS.png)
