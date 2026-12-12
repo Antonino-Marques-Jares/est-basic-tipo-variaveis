@@ -5,4 +5,4 @@
 
 Estamos refazendo os exercícios do livro em Python e criando um pacote python
 
-![Texto alternativo](url_ou_caminho_da_imagem "Título opcional")
+![Dados"]("https://github.com/Antonino-Marques-Jares/est-basic-tipo-variaveis/blob/main/DADOS.png")
